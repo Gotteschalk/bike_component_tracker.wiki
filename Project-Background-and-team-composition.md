@@ -8,8 +8,8 @@ This Bike Component Tracking App was built as a final project of the 16 week Mak
 
 The team is comprised of the following five members:
 
-[Karlo De Guzman](https://github.com/kdeg0040)
-[Gabriel Gonzalez](https://github.com/gabokappa)
-[James Holtan](https://github.com/BigTallJim)
-[Eduard Kulcsickij-Gut](https://github.com/EdZeno)
-[Thomas Ross](https://github.com/Gotteschalk)
+* [Karlo De Guzman](https://github.com/kdeg0040)
+* [Gabriel Gonzalez](https://github.com/gabokappa)
+* [James Holtan](https://github.com/BigTallJim)
+* [Eduard Kulcsickij-Gut](https://github.com/EdZeno)
+* [Thomas Ross](https://github.com/Gotteschalk)
