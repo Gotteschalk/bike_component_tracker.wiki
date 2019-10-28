@@ -16,7 +16,7 @@ You can then call the following API’s :
 
 When you get back the access code for a user, you also get back a refresh code.  This is used to refresh the access code when it has run out.
 
-
+## Reference Documentation
 Full documentation for how to get and refresh the access codes can be found here: https://developers.strava.com/docs/authentication/
 
 The full list of available API's can be found here: http://developers.strava.com/docs/reference/
