@@ -1,8 +1,8 @@
 Proposed tables for database
 
- users |  |  |  |  |
---- | --- | --- | --- | ---
-id | name | email | password | strava_id
+ users |  |  |  |  |  |  |  |
+--- | --- | --- | --- | --- | --- | --- | ---
+id | name | email | password | strava_id | access_token | access_token_expiry | refresh_token  |
 
  bikes |  |  |  |
 --- | --- | --- | ---
